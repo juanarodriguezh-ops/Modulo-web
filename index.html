@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo Web Interactivo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>Formulario web-contacto</h1>
+    <nav>
+      <ul>
+        <li><a href="#" onclick="mostrarSeccion('inicio')">Inicio</a></li>
+        <li><a href="#" onclick="mostrarSeccion('contacto')">Contacto</a></li>
+        <li><a href="#" onclick="mostrarSeccion('ayuda')">Ayuda</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido -->
+  <main>
+   <section id="inicio" class="seccion activa">
+  <h2>Bienvenido</h2>
+  <img src="fotos.jpg" alt="Mi foto" class="foto-perfil">
+  <p class="frase">
+    ¡Hola! Soy Juana valentina rodriguez. Esta página la desarrollé como parte de un
+    proyecto académico para aprender a diseñar y programar módulos web.
+  </p>
+  <blockquote class="frase">
+    "El aprendizaje constante es la clave para crecer y alcanzar nuevas metas."
+  </blockquote>
+</section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="seccion">
+      <h2>Contáctanos</h2>
+      <form id="formContacto">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" required>
+        <small class="error" id="errorNombre">⚠ Este campo es obligatorio</small>
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" required>
+        <small class="error" id="errorTelefono">⚠ Solo números</small>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" required>
+        <small class="error" id="errorCorreo">⚠ Correo inválido</small>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" rows="4" required></textarea>
+        <small class="error" id="errorMensaje">⚠ Este campo es obligatorio</small>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <div id="exito" class="exito">🎉 Formulario enviado con éxito</div>
+    </section>
+
+    <!-- Sección Ayuda -->
+    <section id="ayuda" class="seccion">
+      <h2>Ayuda</h2>
+      <br>
+      <p>Si tienes problemas, contacta con el administrador del sistema.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Mi Proyecto - Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
